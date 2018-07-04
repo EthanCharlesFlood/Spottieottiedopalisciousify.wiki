@@ -62,6 +62,7 @@
     * State: none
 ***
 # AudioFooterBar
+
 * AudioFooterBar + AudioFooterBarContainer
   * State: song + progressbar
   
