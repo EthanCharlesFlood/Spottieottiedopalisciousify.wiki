@@ -1,1 +1,64 @@
-Database schema goes here.
+# Users Table
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| username | string | not null, unique, indexed |
+| email | string | not null, unique, indexed |
+| img_url | string | not null |
+| password_digest | string | not null |
+| session_token | string | not null, indexed, unique |
+| created at | date time | not null |
+| updated at | date time | not null |
+
+# Playlist Table
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| creator_id | integer | not null, unique, indexed |
+| img_url | string | not null |
+| created at | date time | not null |
+| updated at | date time | not null |
+
+creator_id references Users
+
+# Song Table
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| song_file  | string | not null, indexed |
+| song_name  | string | not null |
+| artist_name  | string | not null |
+| album_name | string | not null |
+| playlist_id | integer | not null, indexed |
+| created at | date time | not null |
+| updated at | date time | not null |
+
+Playlist_id references playlists
+
+# Friend Table
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| friender_id | integer | not null, indexed |
+| friendee_id | integer | not null, indexed |
+| created at | date time | not null |
+| updated at | date time | not null |
+
+friender_id and friendee_id reference users
+
+# Follow Table
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| follower_id | integer | not null, indexed |
+| playlist_id | integer | not null, indexed |
+| created at | date time | not null |
+| updated at | date time | not null |
+
+follower_id references users
+playlist_id references playlists
