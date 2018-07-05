@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     Playlists: {
       1: {
@@ -39,4 +39,4 @@
     login: ["Incorrect username/password combination"],
   },
   session: { currentUserId: 1 }
-}
+}`
