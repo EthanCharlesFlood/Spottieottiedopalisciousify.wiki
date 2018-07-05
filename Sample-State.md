@@ -1,4 +1,4 @@
-`{
+ {
   entities: {
     Playlists: {
       1: {
@@ -8,8 +8,8 @@
         song_ids: [1,2]
       },
 
-    },
-    songs: {
+     },
+     songs: {
       1: {
         id: 1
         song_name: "dummy song"
@@ -23,20 +23,20 @@
         artist_name: "other dummies"
         album_name: "dummmies two"
         song_file: link
+      },
      },
-    },
-  ui: {
+   ui: {
     loading: true/false
-  },
-  current_song: {
+   },
+   current_song: {
       id: 1
       title: "name"
       duration: x ms
       song_file: link
       status: [playing, paused]
-  },
-  errors: {
+   },
+   errors: {
     login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 1 }
-}`
+   },
+   session: { currentUserId: 1 }
+ }
