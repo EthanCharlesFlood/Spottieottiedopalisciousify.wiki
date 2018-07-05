@@ -1,5 +1,6 @@
- {
-  entities: {
+# Sample State 
+{ 
+ entities: {
     Playlists: {
       1: {
         id: 1,
@@ -25,9 +26,6 @@
         song_file: link
       },
      },
-   ui: {
-    loading: true/false
-   },
    current_song: {
       id: 1
       title: "name"
@@ -36,7 +34,7 @@
       status: [playing, paused]
    },
    errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Invalid login."],
    },
    session: { currentUserId: 1 }
  }
