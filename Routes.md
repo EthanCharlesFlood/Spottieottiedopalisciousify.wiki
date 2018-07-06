@@ -1,12 +1,21 @@
 # HTML
+
 GET RootPageUrl
+
 # API ENDPOINTS
+
 ## USERS
+
 POST /api/users - Sign up.
+
 ## SESSIONS
+
 POST /api/session - Sign in.
+
 DELETE /api/session - Sign out.
+
 ## PLAYLISTS
+
 GET /api/playlists - List of playlists.
 
 GET /api/playlists/:id - View a specific playlist
