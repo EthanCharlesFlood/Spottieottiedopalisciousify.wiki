@@ -29,6 +29,7 @@ DELETE /api/playlists/:id - Delete a playlist
 # FRONTEND ROUTES
 
 /
+
 /login
 
 /singup
