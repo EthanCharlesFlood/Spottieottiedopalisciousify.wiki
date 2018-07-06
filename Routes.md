@@ -26,6 +26,12 @@ UPDATE /api/playlists/:id - Edit a playlist
 
 DELETE /api/playlists/:id - Delete a playlist
 
+GET /API/playlists/songs/:id - Play a song
+
+POST /API/playlists/songs/ - Add a song
+
+DELETE /API/playlists/songs/ - Remove a song
+
 # FRONTEND ROUTES
 
 /
@@ -43,3 +49,6 @@ DELETE /api/playlists/:id - Delete a playlist
 /playlists/:playlist_id -update a playlist
 
 /playlists/:playlist_id/edit -edit a playlist
+
+/Playlists/:playlist_id/:song_id - play a song 
+
