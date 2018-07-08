@@ -4,21 +4,19 @@
 
  entities: {
 
-    Playlists: {
+      Playlists: {
+  
+        1: {
+  
+          id: 1,
+  
+          title: "Workout Music",
+  
+          img_url: dummy_link.com
 
-      1: {
+          song_ids: [1,2]
 
-        id: 1,
-
-        title: "Workout Music",
-
-        img_url: dummy_link.com
-
-        song_ids: [1,2]
-
-      },
-
-     },
+        },
    
   songs: {
 
@@ -65,6 +63,8 @@
       status: [playing, paused]
 
    },
+ 
+  },
 
    errors: {
 
