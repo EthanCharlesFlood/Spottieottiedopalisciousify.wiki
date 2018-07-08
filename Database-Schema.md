@@ -33,6 +33,10 @@ creator_id references Users
 | created at | date time | not null |
 | updated at | date time | not null |
 
+Playlist_id references playlists
+Artist_id references artists
+Album_id references albums
+
 # Artist_Table
 ***
 | Column Name | Data Type | Details |
@@ -52,7 +56,7 @@ creator_id references Users
 | created at | date time | not null |
 | updated at | date time | not null |
 
-Playlist_id references playlists
+Artist_id references artists
 
 # Friend Table
 ***
