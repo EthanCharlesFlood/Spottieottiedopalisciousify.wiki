@@ -1,10 +1,18 @@
-Wireframes
+# Wireframes
 
-![Create Account Wireframe](https://ibb.co/h4x5e8)
+## Create Account
 
-![Log In Wireframe](https://ibb.co/bKkYz8)
+![Create Account Wireframe](https://s33.postimg.cc/6nhdl8ci7/createaccountwireframe.png)
 
-![Playlist Index Wireframe](https://ibb.co/kpxfe8)
+## Log In
 
-![Playlist Index Wireframe](https://ibb.co/hGKFCT)
+![Log In Wireframe](https://s33.postimg.cc/7prk3s31b/loginwireframe.png) 
+
+## Playlist Index
+
+![Playlist Index Wireframe](https://s33.postimg.cc/hztz310mn/playlistindexwireframe.png)
+
+## Playlist Show
+
+![Playlist Show Wireframe](https://s33.postimg.cc/7prk3sigv/playlistviewwireframe.png)
 
