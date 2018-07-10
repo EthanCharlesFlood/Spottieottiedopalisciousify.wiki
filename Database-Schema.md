@@ -38,6 +38,9 @@ Album_id references albums
 
 #Song_to_playlist Join table
 
+***
+| Column Name | Data Type | Details |
+| --- | --- | --- |
 | id | integer | not null, primary key |
 | song_id  | integer | not null |
 | playlist_id  | integer | not null |
