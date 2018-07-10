@@ -15,6 +15,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+| playlist_name | string | not null |
 | creator_id | integer | not null, unique, indexed |
 | created at | date time | not null |
 | updated at | date time | not null |
@@ -29,13 +30,20 @@ creator_id references Users
 | song_name  | string | not null |
 | artist_id  | string | not null |
 | album_id  | string | not null |
-| playlist_id | integer | not null, indexed |
 | created at | date time | not null |
 | updated at | date time | not null |
 
-Playlist_id references playlists
 Artist_id references artists
 Album_id references albums
+
+#Song_to_playlist Join table
+
+| id | integer | not null, primary key |
+| song_id  | integer | not null |
+| playlist_id  | integer | not null |
+
+Song_id references songs
+Playlist_id references playlists
 
 # Artist_Table
 ***
