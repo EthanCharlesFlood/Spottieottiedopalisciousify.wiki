@@ -4,7 +4,7 @@ Welcome to the Spottieottiedopalisciousify wiki!
 
 +[MVP-List](MVP-List)
 
-+[Schema](Database Schema)
++[Database Schema](Schema)
 
 +[Routes](Routes)
 
