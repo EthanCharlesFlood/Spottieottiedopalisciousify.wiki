@@ -36,7 +36,7 @@ creator_id references Users
 Artist_id references artists
 Album_id references albums
 
-#Song_to_playlist Join table
+# Song_to_playlist Join table
 
 ***
 | Column Name | Data Type | Details |
