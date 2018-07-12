@@ -18,14 +18,13 @@
 
 * Users can view a list of songs/playlists to be played.
 
-## Search (7/14/2018)
-
-* Users can search for songs and playlists.
-
 ## Continuous play while navigating site (7/16/2018)
 
 * Site features audio player bar at bottom of page with continuous playing of selected songs.
 
+## Search (7/14/2018)
+
+* Users can search for songs and playlists.
 
 ## Following playlists/Friending users (7/18/2018)
 
